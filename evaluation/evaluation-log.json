@@ -1,0 +1,205 @@
+{
+  "generatedAt": "2026-06-22T14:51:43.084Z",
+  "mode": "local",
+  "summary": "Success rate: 12/12 (100%). Most common failure type: none. Weakest stage: intent. Repair strategy most often used: field_repair. Total estimated token cost: $0.000000 in local mode. Next fix: add persisted job storage plus queue-backed SSE replay so the same behavior survives server restarts and serverless deployments.",
+  "results": [
+    {
+      "id": 1,
+      "prompt": "Build a CRM for a real estate agency. Agents manage leads, properties, and deals. Admin sees analytics. WhatsApp notifications when a deal closes.",
+      "success": true,
+      "failedStage": null,
+      "repairStages": [],
+      "repairStrategiesUsed": [],
+      "retryCount": 0,
+      "latencyMs": 7,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [
+        "whatsapp"
+      ],
+      "integrationsCorrectlyDetected": true,
+      "validationIssueCodes": []
+    },
+    {
+      "id": 2,
+      "prompt": "Task manager for an engineering team. Tasks have due dates, assignees, priorities, and status. Team lead gets a Slack message when a task is overdue.",
+      "success": true,
+      "failedStage": null,
+      "repairStages": [],
+      "repairStrategiesUsed": [],
+      "retryCount": 0,
+      "latencyMs": 3,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [
+        "slack"
+      ],
+      "integrationsCorrectlyDetected": true,
+      "validationIssueCodes": []
+    },
+    {
+      "id": 3,
+      "prompt": "Inventory system for a warehouse. Products, stock movements, suppliers. Low stock triggers an email alert.",
+      "success": true,
+      "failedStage": null,
+      "repairStages": [],
+      "repairStrategiesUsed": [],
+      "retryCount": 0,
+      "latencyMs": 3,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [
+        "gmail"
+      ],
+      "integrationsCorrectlyDetected": true,
+      "validationIssueCodes": []
+    },
+    {
+      "id": 4,
+      "prompt": "HR tool for a 50-person company. Track employees, leave requests, and performance reviews. Notify manager on Slack when leave is approved.",
+      "success": true,
+      "failedStage": null,
+      "repairStages": [],
+      "repairStrategiesUsed": [],
+      "retryCount": 0,
+      "latencyMs": 3,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [
+        "slack"
+      ],
+      "integrationsCorrectlyDetected": true,
+      "validationIssueCodes": []
+    },
+    {
+      "id": 5,
+      "prompt": "E-commerce backend. Products, orders, customers, payments via Stripe. Order confirmation sent via Gmail.",
+      "success": true,
+      "failedStage": null,
+      "repairStages": [],
+      "repairStrategiesUsed": [],
+      "retryCount": 0,
+      "latencyMs": 3,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [
+        "gmail",
+        "stripe"
+      ],
+      "integrationsCorrectlyDetected": true,
+      "validationIssueCodes": []
+    },
+    {
+      "id": 6,
+      "prompt": "Event management platform. Organizers create events, attendees register, QR check-in at the door. Confirmation via WhatsApp.",
+      "success": true,
+      "failedStage": null,
+      "repairStages": [],
+      "repairStrategiesUsed": [],
+      "retryCount": 0,
+      "latencyMs": 3,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [
+        "whatsapp"
+      ],
+      "integrationsCorrectlyDetected": true,
+      "validationIssueCodes": []
+    },
+    {
+      "id": 7,
+      "prompt": "Project tracker. Projects, milestones, tasks. Sync tasks to Jira. Update a Google Sheet with weekly progress.",
+      "success": true,
+      "failedStage": null,
+      "repairStages": [],
+      "repairStrategiesUsed": [],
+      "retryCount": 0,
+      "latencyMs": 3,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [
+        "google_sheets",
+        "jira"
+      ],
+      "integrationsCorrectlyDetected": true,
+      "validationIssueCodes": []
+    },
+    {
+      "id": 8,
+      "prompt": "An app.",
+      "success": true,
+      "failedStage": null,
+      "repairStages": [
+        "intent"
+      ],
+      "repairStrategiesUsed": [
+        "field_repair"
+      ],
+      "retryCount": 0,
+      "latencyMs": 11,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [],
+      "integrationsCorrectlyDetected": true,
+      "validationIssueCodes": []
+    },
+    {
+      "id": 9,
+      "prompt": "Build something like Notion for doctors.",
+      "success": true,
+      "failedStage": null,
+      "repairStages": [
+        "intent"
+      ],
+      "repairStrategiesUsed": [
+        "field_repair"
+      ],
+      "retryCount": 0,
+      "latencyMs": 3,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [],
+      "integrationsCorrectlyDetected": true,
+      "validationIssueCodes": []
+    },
+    {
+      "id": 10,
+      "prompt": "A platform with login, payments, roles, real-time chat, file uploads, native mobile, analytics, and a marketplace.",
+      "success": true,
+      "failedStage": null,
+      "repairStages": [],
+      "repairStrategiesUsed": [],
+      "retryCount": 0,
+      "latencyMs": 3,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [
+        "stripe"
+      ],
+      "integrationsCorrectlyDetected": true,
+      "validationIssueCodes": []
+    },
+    {
+      "id": 11,
+      "prompt": "A CRM but also a project manager but also an invoicing tool.",
+      "success": true,
+      "failedStage": null,
+      "repairStages": [],
+      "repairStrategiesUsed": [],
+      "retryCount": 0,
+      "latencyMs": 3,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [],
+      "integrationsCorrectlyDetected": true,
+      "validationIssueCodes": []
+    },
+    {
+      "id": 12,
+      "prompt": "Task manager, but make it smart.",
+      "success": true,
+      "failedStage": null,
+      "repairStages": [
+        "intent"
+      ],
+      "repairStrategiesUsed": [
+        "field_repair"
+      ],
+      "retryCount": 0,
+      "latencyMs": 3,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [],
+      "integrationsCorrectlyDetected": true,
+      "validationIssueCodes": []
+    }
+  ]
+}
